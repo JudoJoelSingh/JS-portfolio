@@ -869,3 +869,6 @@ body {
   .nav nav a { font-size: 8px; }
   .skill-group h3 { font-size: 9px; }
 }
+
+/* Remove the old decorative cloud; the Mario clouds above are animated. */
+.hero:before { display: none; }
