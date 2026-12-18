@@ -767,3 +767,83 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .mario-cloud, .mario-brick { animation: none !important; }
 }
+
+/* Fuel Sense AI thumbnail: balanced dashboard layout at every card width. */
+.project-preview .fuel-ui {
+  width: min(84%, 560px);
+  height: min(82%, 232px);
+  min-height: 0;
+  padding: 17px 20px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  background: linear-gradient(145deg, #f4f7e9, #dce7c9);
+  border: 3px solid #172b46;
+  box-shadow: 6px 6px 0 rgba(23,43,70,.28);
+  transform: none;
+}
+.fuel-ui .preview-top {
+  flex: 0 0 auto;
+  align-items: center;
+  padding-bottom: 9px;
+  border-bottom: 1px solid rgba(23,43,70,.16);
+  color: #23445f;
+  font-size: 8px;
+}
+.fuel-ui .preview-top b { font-size: 8px; letter-spacing: .09em; }
+.fuel-ui .preview-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: clamp(8px, 2vw, 24px);
+  margin: 0;
+  align-items: center;
+}
+.fuel-ui .preview-metrics div { min-width: 0; gap: 5px; }
+.fuel-ui .preview-metrics small {
+  font-size: clamp(6px, .65vw, 8px);
+  line-height: 1.4;
+  white-space: nowrap;
+  letter-spacing: .03em;
+}
+.fuel-ui .preview-metrics strong {
+  font-size: clamp(18px, 2.1vw, 27px);
+  line-height: 1;
+  white-space: nowrap;
+}
+.fuel-ui .preview-metrics em { font-size: 8px; }
+.fuel-ui .chart-bars {
+  position: relative;
+  inset: auto;
+  flex: 1 1 auto;
+  min-height: 34px;
+  height: auto;
+  margin: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(3px, .7vw, 7px);
+  padding: 0 2px;
+  border-bottom: 1px solid rgba(23,43,70,.18);
+}
+.fuel-ui .chart-bars i {
+  min-width: 0;
+  border-radius: 2px 2px 0 0;
+  background: linear-gradient(180deg,#a5d900,#65a92a);
+}
+.fuel-ui .preview-foot {
+  position: relative;
+  inset: auto;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 7px;
+}
+.fuel-ui .preview-foot span { font-size: 7px; white-space: nowrap; }
+.fuel-ui .preview-foot b { font-size: 7px; text-align: right; }
+@media (max-width: 560px) {
+  .project-preview .fuel-ui { width: 88%; height: 80%; padding: 13px 14px 11px; gap: 8px; }
+  .fuel-ui .preview-metrics { gap: 8px; }
+  .fuel-ui .preview-metrics small { font-size: 6px; }
+  .fuel-ui .preview-metrics strong { font-size: clamp(17px, 5vw, 22px); }
+  .fuel-ui .preview-foot span, .fuel-ui .preview-foot b { font-size: 6px; }
+}
