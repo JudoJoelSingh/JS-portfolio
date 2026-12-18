@@ -26,6 +26,17 @@ export default function Home() {
     <header className="nav shell"><Link href="#home" className="brand" aria-label="Judo home">J<span>.</span></Link><nav aria-label="Main navigation"><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#stack">STACK</a><a href="#contact">CONTACT</a></nav><a className="nav-availability" href="#contact"><i /> OPEN TO INTERNSHIPS</a></header>
 
     <section className="hero shell" id="home">
+      <div className="mario-world" aria-hidden="true">
+        <div className="mario-cloud cloud-one"><i /><i /><i /></div>
+        <div className="mario-cloud cloud-two"><i /><i /><i /></div>
+        <div className="mario-cloud cloud-three"><i /><i /><i /></div>
+        <div className="mario-hill hill-back" />
+        <div className="mario-hill hill-front" />
+        <div className="mario-bush bush-one" /><div className="mario-bush bush-two" />
+        <div className="mario-brick brick-one">?</div><div className="mario-brick brick-two">▦</div>
+        <div className="mario-pipe"><span /></div>
+        <div className="mario-ground"><span /></div>
+      </div>
       <div className="hero-meta"><span>PORTFOLIO / 2026</span><span>ECE STUDENT × DEVELOPER</span></div>
       <div className="hero-title-wrap">
         <div className="hero-copy"><p className="hero-overline">HELLO, INTERNET. TRY TO KEEP UP.</p><h1>I BUILD<br /><span>THINGS.</span><sup>™</sup></h1><div className="hero-aside"><span className="asterisk">✳</span><p>Sometimes they work.<br />Usually they slap.</p></div></div>
