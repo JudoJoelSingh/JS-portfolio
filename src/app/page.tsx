@@ -23,7 +23,7 @@ export default function Home() {
     <MotionEffects />
     <div className="ambient-background" aria-hidden="true"><span /><span /><span /></div>
     <div className="top-strip"><span>INDEPENDENT DEVELOPER / INDIA</span><span>NO TEMPLATE PERSONALITY INCLUDED <b>✳</b></span></div>
-    <header className="nav shell"><Link href="#home" className="brand" aria-label="Judo home">J<span>.</span></Link><nav aria-label="Main navigation"><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#stack">STACK</a><a href="#contact">CONTACT</a></nav><a className="nav-availability" href="#contact"><i /> OPEN TO INTERNSHIPS</a></header>
+    <header className="nav shell"><Link href="#home" className="brand" aria-label="Judo home">JS</Link><nav aria-label="Main navigation"><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#stack">STACK</a><a href="#contact">CONTACT</a></nav><a className="nav-availability" href="#contact"><i /> OPEN TO INTERNSHIPS</a></header>
 
     <section className="hero shell" id="home">
       <div className="mario-world" aria-hidden="true">
@@ -75,6 +75,6 @@ export default function Home() {
       <div className="social-row"><a href="https://github.com/JudoJoelSingh" target="_blank" rel="noreferrer"><Github size={17} /> GITHUB</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><Linkedin size={17} /> LINKEDIN</a><a href="mailto:add-your-email@example.com"><Mail size={17} /> EMAIL</a><span>NO SPAM. NO NFT PITCHES. PLEASE.</span></div>
     </div></section>
 
-    <footer className="footer shell"><Link href="#home" className="brand footer-brand">J<span>.</span></Link><span>DESIGNED WITH INTENT. BUILT WITH CODE.</span><a href="#home">BACK TO TOP ↑</a><span>© 2026 JUDO JOEL SINGH</span></footer>
+    <footer className="footer shell"><Link href="#home" className="brand footer-brand">JS</Link><span>DESIGNED WITH INTENT. BUILT WITH CODE.</span><a href="#home">BACK TO TOP ↑</a><span>© 2026 JUDO JOEL SINGH</span></footer>
   </main>;
 }

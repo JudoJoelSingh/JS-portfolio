@@ -847,3 +847,25 @@ body {
   .fuel-ui .preview-metrics strong { font-size: clamp(17px, 5vw, 22px); }
   .fuel-ui .preview-foot span, .fuel-ui .preview-foot b { font-size: 6px; }
 }
+
+/* Slightly larger small typography + JS monogram */
+.brand { font-size: 25px; letter-spacing: -.08em; }
+.top-strip { font-size: 8px; }
+.nav nav a, .nav-availability { font-size: 11px; }
+.hero-meta, .hero-index { font-size: 11px; }
+.hero-overline, .eyebrow { font-size: 11px; }
+.hero-aside p { font-size: 12px; }
+.text-link { font-size: 11px; }
+.project-meta { font-size: 9px; }
+.project-info > p { font-size: 14px; }
+.tag-row span { font-size: 9px; }
+.project-links a, .coming-soon { font-size: 10px; }
+.work-footnote { font-size: 10px; }
+.skill-group h3 { font-size: 11px; }
+.about-mark { font-size: 9px; }
+@media (max-width: 560px) {
+  .brand { font-size: 20px; }
+  .top-strip { font-size: 7px; }
+  .nav nav a { font-size: 8px; }
+  .skill-group h3 { font-size: 9px; }
+}
