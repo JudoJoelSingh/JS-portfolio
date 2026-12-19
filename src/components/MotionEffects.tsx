@@ -26,7 +26,7 @@ export default function MotionEffects() {
     const cursor = document.createElement("div");
     cursor.className = "premium-cursor";
     cursor.setAttribute("aria-hidden", "true");
-    cursor.innerHTML = '<span class="cursor-star">✳</span><span class="cursor-label">EXPLORE</span>';
+    // Minimal ring-and-dot cursor; the center dot is drawn in CSS.
     if (finePointer && !reduceMotion) document.body.appendChild(cursor);
 
     const magneticItems = Array.from(document.querySelectorAll<HTMLElement>(

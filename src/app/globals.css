@@ -889,26 +889,33 @@ body {
   z-index: 10000;
   top: 0;
   left: 0;
-  width: 58px;
-  height: 58px;
+  width: 16px;
+  height: 16px;
   display: grid;
   place-items: center;
   pointer-events: none;
   opacity: 0;
-  transform: translate3d(calc(var(--cursor-x) - 50%), calc(var(--cursor-y) - 50%), 0) scale(.72);
-  transition: opacity .2s ease, transform .22s cubic-bezier(.2,.8,.2,1);
-  border: 1px solid rgba(38,121,201,.7);
+  transform: translate3d(calc(var(--cursor-x) - 50%), calc(var(--cursor-y) - 50%), 0) scale(.75);
+  transition: opacity .16s ease, transform .16s ease, background .16s ease, border-color .16s ease;
+  border: 1.5px solid #2679c9;
   border-radius: 50%;
-  background: rgba(255,248,220,.78);
-  box-shadow: 0 5px 24px rgba(23,43,70,.12);
-  backdrop-filter: blur(7px);
+  background: rgba(255,248,220,.9);
+  box-shadow: 0 1px 7px rgba(23,43,70,.16);
+}
+.premium-cursor::after {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #e94335;
 }
 .premium-cursor.cursor-ready { opacity: 1; transform: translate3d(calc(var(--cursor-x) - 50%), calc(var(--cursor-y) - 50%), 0) scale(1); }
-.premium-cursor .cursor-star { color: #e94335; font-size: 23px; line-height: 1; transition: transform .25s ease; }
-.premium-cursor .cursor-label { position: absolute; top: calc(100% + 7px); left: 50%; padding: 4px 6px; color: #fff8dc; background: #172b46; font: 7px var(--mono); letter-spacing: .08em; white-space: nowrap; opacity: 0; transform: translate(-50%, -4px); transition: .2s ease; }
-.premium-cursor.cursor-active { transform: translate3d(calc(var(--cursor-x) - 50%), calc(var(--cursor-y) - 50%), 0) scale(1.28); background: #ffcf35; border-color: #e94335; }
-.premium-cursor.cursor-active .cursor-star { transform: rotate(45deg); }
-.premium-cursor.cursor-card .cursor-label { opacity: 1; transform: translate(-50%, 0); }
+.premium-cursor.cursor-active {
+  width: 20px;
+  height: 20px;
+  background: #ffcf35;
+  border-color: #e94335;
+}
 body:has(.premium-cursor) { cursor: none; }
 body:has(.premium-cursor) a, body:has(.premium-cursor) button { cursor: none; }
 .magnetic-target { translate: var(--mag-x, 0) var(--mag-y, 0); transition: translate .22s cubic-bezier(.2,.8,.2,1); }
